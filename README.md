@@ -26,6 +26,6 @@ These steps need Linux, macOS or WSL on Windows, because the repo's scripts use 
 | Doc | What it covers |
 |---|---|
 | 🗺️ [Lakehouse plan](docs/plans/2026_12_18_databricks_lakehouse_plan.md) | The design, the build phases and the key terms |
-| 🧊 [Delta or Iceberg decision](docs/decisions/2026_12_18_adr_delta_vs_iceberg.md) | Which table format the lakehouse uses, and why |
+| 🧊 [Delta or Iceberg decision](docs/decisions/2026_12_18_adr_delta_vs_iceberg.md) | Which table format is proposed for the lakehouse, and why |
 | ⚖️ [Databricks versus Snowflake](docs/reference/2026_12_18_databricks_vs_snowflake.md) | The pros and cons of each platform |
 | 🤝 [Contributing](.github/CONTRIBUTING.md) | The branch, commit and pull request rules |
