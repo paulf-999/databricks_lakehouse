@@ -3,13 +3,13 @@
 # The last matching rule wins. Use team handles, not individuals.
 
 # Default: everything in the repo
-*                 @your-org/your-team
+*                 @paulf-999
 
 # GitHub meta (workflows, PR/issue templates)
-.github/          @your-org/your-team
+.github/          @paulf-999
 
 # Documentation
-docs/             @your-org/your-team
+docs/             @paulf-999
 
 # Tooling & scripts
-src/              @your-org/your-team
+src/              @paulf-999

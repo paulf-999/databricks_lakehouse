@@ -22,9 +22,9 @@ Each doc is scored against [`docs/maintenance/quality/themes/quality_themes_mark
 | Doc | Scored by | Core coverage | Leanness | Clarity | Maintainability | Accuracy | Score | Gaps |
 |---|---|---|---|---|---|---|---|---|
 | | | *Covers reader's tasks* | *Short, no repeats* | *Easy to follow and skim* | *Won't drift* | *Correct today* | | |
-| [`CLAUDE.md`](../../../../CLAUDE.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
+| [`CLAUDE.md`](../../../../CLAUDE.md) | Independent review | 🟡 1 | ✅ 2 | ✅ 2 | ✅ 2 | 🟡 1 | **B · 8/10** | Core coverage: no link to the lakehouse plan or to-dos. Accuracy: its comment mentions TODOs that are already filled in. |
 | [`.github/CONTRIBUTING.md`](../../../../.github/CONTRIBUTING.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
-| [`README.md`](../../../../README.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
+| [`README.md`](../../../../README.md) | Independent review | ❌ 0 | ✅ 2 | 🟡 1 | ✅ 2 | 🟡 1 | **D · 6/10** | Core coverage: no audience, setup or links to the docs. Clarity: doesn't explain "lakehouse". Accuracy: reads as if the lakehouse is already built. |
 | [`SECURITY.md`](../../../../.github/SECURITY.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
 | [`docs` README](../../../README.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
 | [Branching strategy](../../../git_branching_strategy.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
@@ -39,3 +39,7 @@ Each doc is scored against [`docs/maintenance/quality/themes/quality_themes_mark
 | [ADR guide](../../../adr/README.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
 | [ADR log](../../../adr/log/README.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
 | [ADR template](../../../adr/adr_template.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
+| [Delta or Iceberg ADR](../../../decisions/2026_12_18_adr_delta_vs_iceberg.md) | Independent review | 🟡 1 | ✅ 2 | 🟡 1 | ✅ 2 | 🟡 1 | **C · 7/10** | Core coverage: doesn't say who it's for. Clarity: terms such as change data feed aren't explained. Accuracy: names the to-do list without its folder, and reviewers found some Iceberg limits out of date. |
+| [Lakehouse plan](../../../plans/2026_12_18_databricks_lakehouse_plan.md) | Independent review | 🟡 1 | ✅ 2 | 🟡 1 | ✅ 2 | 🟡 1 | **C · 7/10** | Core coverage: doesn't say who it's for. Clarity: Kimball, Data Vault and Lakeflow aren't explained. Accuracy: says the README opens with a diagram, but it has none. |
+| [Lakehouse to-dos](../../../plans/2026_12_18_databricks_lakehouse_todos.md) | Independent review | 🟡 1 | ✅ 2 | ✅ 2 | 🟡 1 | ✅ 2 | **B · 8/10** | Core coverage: doesn't say who it's for. Maintainability: hand-written hour totals drift when a task changes. |
+| [Databricks versus Snowflake](../../../reference/2026_12_18_databricks_vs_snowflake.md) | Independent review | 🟡 1 | ✅ 2 | 🟡 1 | ✅ 2 | 🟡 1 | **C · 7/10** | Core coverage: doesn't say who it's for. Clarity: product names such as Snowpark aren't explained. Accuracy: says Databricks is already built, but the build is pending. |

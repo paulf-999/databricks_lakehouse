@@ -1,10 +1,10 @@
-# CLAUDE.md — <project_name>
+# CLAUDE.md — databricks_lakehouse
 
 <!-- Starting point: fill in the TODOs and keep this file lean, since Claude reads all of it every session. Add a line only when Claude repeatedly gets something wrong, and link to .github/CONTRIBUTING.md and docs/ rather than repeating them. -->
 
 ## Project
 
-<!-- TODO: what this repo does, who uses it, and anything Claude keeps getting wrong here -->
+A small Databricks lakehouse on AWS, built to learn the platform and explain it in interviews.
 
 | Task | Command |
 |---|---|
