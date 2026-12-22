@@ -24,7 +24,7 @@ Each doc is scored against [`docs/maintenance/quality/themes/quality_themes_mark
 | | | *Covers reader's tasks* | *Short, no repeats* | *Easy to follow and skim* | *Won't drift* | *Correct today* | | |
 | [`CLAUDE.md`](../../../../CLAUDE.md) | Independent review | 🟡 1 | ✅ 2 | ✅ 2 | ✅ 2 | 🟡 1 | **B · 8/10** | Core coverage: no link to the lakehouse plan or to-dos. Accuracy: its comment mentions TODOs that are already filled in. |
 | [`.github/CONTRIBUTING.md`](../../../../.github/CONTRIBUTING.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
-| [`README.md`](../../../../README.md) | Independent review | ❌ 0 | ✅ 2 | 🟡 1 | ✅ 2 | 🟡 1 | **D · 6/10** | Core coverage: no audience, setup or links to the docs. Clarity: doesn't explain "lakehouse". Accuracy: reads as if the lakehouse is already built. |
+| [`README.md`](../../../../README.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
 | [`SECURITY.md`](../../../../.github/SECURITY.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
 | [`docs` README](../../../README.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
 | [Branching strategy](../../../git_branching_strategy.md) | Independent review | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | ✅ 2 | **A · 10/10** | — |
