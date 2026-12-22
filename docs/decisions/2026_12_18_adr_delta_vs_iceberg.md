@@ -1,6 +1,3 @@
-<!-- version: 0.1.0 -->
-<!-- created: 2026-12-18 -->
-<!-- updated: 2026-12-18 -->
 # 🧊 ADR: Delta Lake or Apache Iceberg for the lakehouse tables
 
 **Purpose:** Records which table format the Databricks lakehouse uses, and why.

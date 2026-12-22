@@ -1,6 +1,3 @@
-<!-- version: 0.10.0 -->
-<!-- created: 2026-12-18 -->
-<!-- updated: 2026-12-18 -->
 # ⚖️ Databricks versus Snowflake
 
 **Purpose:** Sets out the pros and cons of Databricks over Snowflake, ready to explain in an interview.

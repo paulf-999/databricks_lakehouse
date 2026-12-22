@@ -1,6 +1,3 @@
-<!-- version: 0.3.0 -->
-<!-- created: 2026-12-18 -->
-<!-- updated: 2026-12-18 -->
 # 🧱 Databricks lakehouse learning plan
 
 **Purpose:** Sets out how to build a small Databricks lakehouse on AWS, to learn the platform and explain it confidently in interviews.

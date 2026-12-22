@@ -1,6 +1,3 @@
-<!-- version: 0.13.0 -->
-<!-- created: 2026-12-18 -->
-<!-- updated: 2026-12-18 -->
 # ✅ Databricks lakehouse to-dos
 
 **Purpose:** Tracks the tasks needed to deliver the Databricks lakehouse learning plan.
