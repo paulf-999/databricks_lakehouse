@@ -22,14 +22,15 @@ This decision record is a Phase 3 task in the Databricks lakehouse to-do list, i
 - 🧊 **Apache Iceberg:** the open format Snowflake, Trino and Athena all read.
 - 🔒 **Lock-in risk:** Delta alone ties the data more closely to Databricks.
 - 🆕 **What changed:** Databricks now supports managed Iceberg as well as Delta.
+- 🔢 **Iceberg v3:** a newer version of the format, which lifts some v2 limits below.
 
 ## ⚖️ Options
 
 | Option | Strengths | Weaknesses |
 |---|---|---|
 | 📄 **Delta only** | • **Native:** every feature works.<br>• **Simple:** no extra setup. | • **Lock-in:** Iceberg engines can't read it.<br>• **Story:** weak on openness. |
-| 🧊 **Managed Iceberg** | • **Open:** other engines read and write.<br>• **Exit:** easiest to leave Databricks. | • **Gaps:** no row filters or masks.<br>• **Incremental:** no change data feed. |
-| 🔀 **Delta with Iceberg reads** | • **Native:** Delta inside Databricks.<br>• **Open:** Iceberg engines read gold. | • **Read-only:** outside engines can't write.<br>• **Limits:** not for streaming tables. |
+| 🧊 **Managed Iceberg** | • **Open:** other engines read and write.<br>• **Exit:** easiest to leave Databricks. | • **Gaps:** only features Iceberg itself has.<br>• **Incremental:** change data feed needs v3. |
+| 🔀 **Delta with Iceberg reads** | • **Native:** Delta inside Databricks.<br>• **Open:** Iceberg engines read gold. | • **Read-only:** outside engines can't write.<br>• **Limits:** streaming tables need v3. |
 
 ## ✅ Decision
 
@@ -39,10 +40,11 @@ This decision record is a Phase 3 task in the Databricks lakehouse to-do list, i
 
 ## 🔍 Consequences
 
-- ✅ **Good:** every Databricks feature works, including row filters and masks.
+- ✅ **Good:** bronze and silver keep every Delta feature, including change data feed.
 - ✅ **Good:** Snowflake or Trino can read gold without copying any data.
 - ⚠️ **Cost:** outside engines can read gold but can't write to it.
-- ⚠️ **Cost:** gold can't be a streaming table or a materialised view.
+- ⚠️ **Cost:** deletion vectors, streaming tables and materialised views in gold need Iceberg v3.
+- ⚠️ **Cost:** row filters or masks on gold block outside reads, except through a setup documented only for Spark.
 
 ## 🔁 Review triggers
 
@@ -57,4 +59,6 @@ This decision record is a Phase 3 task in the Databricks lakehouse to-do list, i
 
 - [Databricks: Read Delta tables with Iceberg clients](https://docs.databricks.com/aws/en/delta/uniform)
 - [Databricks: What is Apache Iceberg in Databricks?](https://docs.databricks.com/aws/en/iceberg/index.md)
+- [Databricks: Use change data feed](https://docs.databricks.com/aws/en/tables/features/change-data-feed)
+- [Databricks: Row filters and column masks](https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/)
 - [Databricks blog: Unity Catalog and the next era of Apache Iceberg](https://databricks.com/blog/unity-catalog-and-next-era-apache-icebergtm)
